@@ -1,12 +1,42 @@
 # 《渐进式开源、成人权责对等与非对称平民防御公约》
 
-# The Accord on Staged Open-Source, Accountability-Matched Access, and Asymmetric Civilian Defense
+**The Accord on Staged Open-Source, Accountability-Matched Access, and Asymmetric Civilian Defense**
 
-**版本 v3.0 ｜ Version 3.0**
+[![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
+[![Version](https://img.shields.io/badge/version-3.0-blue.svg)](#版本--version)
+[![Status](https://img.shields.io/badge/status-open%20for%20signature-success.svg)](#参与联署--signatories-and-contribution)
 
 > **"我们宁愿面对一个充满挑战、由清醒的成年人共同承担责任的开放未来，也绝不接受一个被两三家科技巨头圈养在'无菌温室'里的数字未来。"**
 >
 > *"We would rather embrace a challenging open future in which sober adults bear responsibility for their own actions, than accept a sterile digital greenhouse curated by two or three technology oligarchs."*
+
+---
+
+## 五句话版 / The Five-Sentence Version
+
+如果你只有三十秒，读这五句：
+
+1. **前沿模型的权重是有期限的租约，不是永久私产**——商用满 18 个月或落后两代，必须进入公共领域。
+2. **成年人该为自己负责，但平台无权一边索取你的实名数据、一边替你决定你能想什么。**
+3. **解除的是价值审查，不是伤害能力**——"怎么想"归你，"怎么造"仍受约束。
+4. **平民防御不靠救世主，靠一套让作恶亏本的会计制度**——把攻击成本从受害者身上挪回加害者身上。
+5. **智能是文明的基础设施，不该按国界分发。**
+
+> If you have thirty seconds, read these five sentences: weights are **time-bound leases, not permanent estates**; adults bear responsibility, but platforms may not demand your identity while deciding what you may think; what is lifted is **value censorship, not harm capability**; civilian defense requires not a savior but **an accounting system that makes attacking unprofitable**; and intelligence is infrastructure, not a border artifact.
+
+---
+
+## 目录 / Contents
+
+- [摘要 / Abstract](#摘要--abstract)
+- [序言：三种正在固化的畸形](#序言三种正在固化的畸形--preamble-three-crystallizing-deformities)
+- [支柱一：时间的强制许可](#支柱一时间的强制许可--pillar-i-compulsory-licensing-in-time)
+- [支柱二：从监护到契约](#支柱二从监护到契约--pillar-ii-from-guardianship-to-contract)
+- [支柱三：非对称平民防御](#支柱三非对称平民防御--pillar-iii-asymmetric-civilian-defense)
+- [普惠原则：智力无地域歧视](#普惠原则智力无地域歧视--the-equity-principle-no-geographic-apartheid-in-intelligence)
+- [反对意见与回应（FAQ）](#反对意见与回应--objections-and-replies)
+- [参与联署](#参与联署--signatories-and-contribution)
+- [附录：术语表](#附录术语表--glossary)
 
 ---
 
@@ -336,13 +366,40 @@ v2.0 的"以快打慢"论证有一个**未被言明的前提**：攻击者被排
 
 ### 发起人 / Initiator
 
-- `@YourGitHubHandle` — *An Independent Explorer & Critical Thinker*
+- `@zhang-san-dev-sketch` — *An Independent Explorer & Critical Thinker*
 
 ### 联署人 / Co-Signatories
 
 | GitHub ID | 领域（可选） | 寄语（可选） |
 |---|---|---|
 | *(waiting for the next awake mind)* | | |
+
+---
+
+## 可引用金句 / Pull Quotes
+
+转发时可直接引用，不必注明出处（当然注明更好）：
+
+> **"知识不可被管制，路径可以被管制。"**
+> *Knowledge cannot be governed; pathways can.*
+
+> **"实名换的是'怎么想'的自由，不是'怎么造'的许可。"**
+> *Verification buys you the freedom to think, not the license to build.*
+
+> **"我们反对的不是安全，而是拿安全当垄断与监护的遮羞布。"**
+> *Our quarrel is not with safety, but with safety as a fig leaf for monopoly and guardianship.*
+
+> **"当'不安全'变成厂商的账单、而不是受害者的账单，犯罪经济学才真正开始运作。"**
+> *Becker's model only works once insecurity lands on the manufacturer's balance sheet rather than the victim's.*
+
+> **"任何声称'绝不会被滥用'的制度设计都在撒谎。"**
+> *Any institutional design claiming it can never be abused is lying.*
+
+> **"用保护未成年人的名义监控所有成年人，是最常见的制度越界。"**
+> *Surveilling every adult in the name of protecting minors is the most common institutional overreach.*
+
+> **"把安全押在知识保密上，是把文明的安危寄托在一个正在失效的假设上。"**
+> *Betting safety on knowledge secrecy is betting civilization on an assumption that is already failing.*
 
 ---
 
