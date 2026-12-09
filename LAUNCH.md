@@ -296,3 +296,81 @@ I'm specifically interested in where Pillar I breaks under export control.
 **发 HN，然后老老实实回复每一条评论。**
 
 一份有争议但作者认真回应的帖子，比十篇无人回应的转载更有价值。HN 的评论区本身就是最好的同行评审。
+
+---
+
+## 七、关于「给 awesome 列表提 PR 收录」——先别急
+
+这是流传最广的引流建议，但**对刚发布的个人宣言，成功率接近于零**。我把最对口的两个列表实际查了一遍：
+
+| 列表 | 星标 | 实际收录什么 | 我们能进吗 |
+|---|---|---|---|
+| `EthicalML/awesome-artificial-intelligence-regulation` | 1.5k | 按国家分类的**官方监管文件**（EU AI Act、美国 EO 等） | ❌ 不收个人提案 |
+| `agentrust-io/awesome-ai-governance` | 80 | 工程向资源：policy-as-code 工具、guardrail 框架、标准规范 | ❌ 偏软件与标准，不收宣言 |
+| `AthenaCore/AwesomeResponsibleAI` | 158 | 论文、报告、课程 | ⚠️ 可能，但需包装成 research proposal |
+
+**结论：不要现在提。** 现在提 PR 有三个坏处：
+1. 被拒之后，这些列表的维护者会记住你的仓库是"自我推广"；
+2. 大多数 awesome 列表的 CONTRIBUTING 明确排除 opinion piece 与 self-submission；
+3. 浪费时间，而这段时间本该用来回复 HN/Reddit 的真实评论。
+
+**正确的时机**：等仓库有 50+ star、或被 HN/Reddit 讨论过、或被别人引用之后。那时提 PR 叫"收录一个有影响力的资源"，现在提叫"给自己打广告"。
+
+---
+
+### 附：等时机成熟后再用的 PR 申请语
+
+**PR 标题**
+```
+Add: The AI Accord — staged open-source mandate & accountability-matched access
+```
+
+**PR 正文**（简短，别写小作文）
+```
+This PR adds a governance framework proposal to the [对应分类] section.
+
+**What it is:** A bilingual (EN/CN) institutional design for frontier AI
+governance, structured as three mechanisms rather than principles:
+
+1. Time-bound compulsory licensing — weights enter the public domain 18
+   months after first commercial inference, or at N+2 generations, with
+   three anti-arbitrage triggers (including a 30-month backstop).
+2. Accountability-matched access — a two-layer guardrail model that
+   separates value-layer filtering (lifted for verified adults) from
+   capability-layer constraints (CBRN, autonomous exploit weaponization,
+   never lifted).
+3. Asymmetric civilian defense — common-carrier routing, edge-model
+   threat intelligence with multi-signature provenance, and
+   internalization of attack-cost externalities via supply-chain liability.
+
+**Why it may be relevant here:** It is one of the few proposals that
+specifies triggers, auditors, and cost allocation rather than restating
+values, and it explicitly documents its own failure modes (unlearning is
+not a security boundary; latency asymmetry cannot stop zero-days).
+
+**Link:** https://github.com/zhang-san-dev-sketch/ai-accord
+**License:** CC BY-SA 4.0
+
+Happy to adjust placement or trim the description to match the list's style.
+```
+
+**关键**：一句话说清"为什么适合这个列表"，别复述全文。维护者每天看几十个 PR，读不完你的宣言。
+
+---
+
+## 八、传播失真比没人看更严重
+
+有一条底线必须写在方案里：**发帖文案不能比原文更刺激。**
+
+为了让帖子"有流量"，很容易把文件里最难、最反直觉的设计删掉，只留下最抓眼的部分。比如把「价值层解除 / 能力层保留」这套两层结构，简化成「verified adults get zero censorship」——这在 r/LocalLLaMA 会收获掌声，在 r/singularity 或 r/aiethics 会被当成立场极端的帖子群嘲。
+
+更糟的是：**点进来的人会发现原文和你宣传的不一样。** 一次失真传播换来的流量，会在第二次失去全部可信度。
+
+所以 Reddit/HN 的帖子必须包含这句（几乎不能省）：
+
+> To be clear: value-layer censorship is lifted for verified adults, but
+> capability-layer constraints (CBRN synthesis, autonomous exploit
+> weaponization) are **not** lifted. One is a value judgment; the other is
+> an operational capacity for irreversible physical harm.
+
+这句话会让帖子少一些"无脑点赞"，但换来的是**能认真讨论的读者**——而后者才会给你提 Issue、帮你传播、替你背书。
