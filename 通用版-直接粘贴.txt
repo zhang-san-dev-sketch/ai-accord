@@ -1,0 +1,51 @@
+════════════════════════════════════════════
+标题（复制这一行）
+════════════════════════════════════════════
+
+I tried to write AI governance as a statute instead of a manifesto — with triggers, auditors, and a cost model
+
+
+════════════════════════════════════════════
+正文（复制下面全部，不含星号，粘进去就是干净的）
+════════════════════════════════════════════
+
+Most AI governance writing fails the same test: it says what should happen, not when it triggers, who checks, or who pays. A manifesto can say "AI should be safe." A statute has to answer all three.
+
+I tried to draft the statute. Three mechanisms, each with its own failure mode documented.
+
+Pillar One: Time-bound compulsory licensing.
+
+Frontier weights become public 18 months after first commercial inference, or at N+2 generations. Giants keep an exclusivity window to recoup R&D, then sell generational defense advantage instead of permanent monopoly. Three triggers close the arbitrage routes: "research preview" delaying the commercial clock, and minor finetunes faking generational progress. A new generation requires either 3x training compute or a 20% relative capability gain on public benchmarks, and there is a 30-month backstop from training completion.
+
+Pillar Two: Accountability-matched access.
+
+Not "no guardrails," which is the caricature. The draft separates value-layer filtering (lifted for verified adults, because sex, politics, offense and art are value judgments with no objectively correct answer) from capability-layer constraints (never lifted, because CBRN synthesis and autonomous exploit weaponization are operational capacities for irreversible physical harm). Verification buys you the freedom to think, not the license to build.
+
+Privacy is enforced by threshold secret sharing rather than policy promises: session keys are split across platform, independent auditor and judiciary, so the platform cannot decrypt alone. That is math, not a pinky promise.
+
+Pillar Three: Asymmetric civilian defense.
+
+This is the part I am least sure about. The appealing version is "edge small models get millisecond threat warnings over a fast lane." But that argument has an unstated premise: that attackers are excluded from the fast lane. If the lane is open, attackers share the latency advantage. So the honest version is traffic-shape classification (high fan-out, low-entropy payloads, scanning distributions) with QoS degradation. No identity screening, anonymity preserved, but it cannot stop zero-days.
+
+And the economics point I think is most underrated. Becker's model assumes the offender bears the cost. In cybersecurity they do not: botnet compute is paid for by infected victims, so the attacker's marginal cost approaches zero, and "raising attack cost" inflicts no pain on the actual attacker. The fix is to internalize the externality through security baselines, supply-chain liability and statutory update obligations, so that insecurity lands on the manufacturer's balance sheet rather than the victim's.
+
+Two things I had to concede, and I would rather say them up front than have them pointed out. Unlearning is not a security boundary: few-shot finetuning restores erased capability, which is why the draft moves CBRN defense from the knowledge layer to physical pathway control. And latency asymmetry cannot stop zero-days; it is an enhancement, never a foundation.
+
+Full text, bilingual, with a 10-question FAQ and a glossary:
+
+https://github.com/zhang-san-dev-sketch/ai-accord
+
+Where does this break first? My own guess is the export-control conflict in Pillar One.
+
+
+════════════════════════════════════════════
+发出去后，马上在评论区回复这段
+════════════════════════════════════════════
+
+Author here. Two things I would rather flag myself than have flagged for me.
+
+First, unlearning does not work against anyone with compute. My first draft had "unlearn CBRN knowledge before open-sourcing" as the safety measure. Then I read enough capability-recovery papers to realize that is theater. The draft now moves the defense to physical pathway control: precursor registration, synthesis-order screening, export control. And it explicitly admits that open release shifts responsibility to national regimes. That is a real cost, and I would rather state it than hide it.
+
+Second, the two-layer guardrail split is the load-bearing wall. If someone can show that value-layer and capability-layer cannot actually be separated at the model level, Pillar Two collapses. I suspect this is the weakest joint.
+
+What I am least confident about: whether Pillar One survives export control at all, and whether threshold secret sharing is practically deployable at consumer scale. Happy to be told I am wrong on either.

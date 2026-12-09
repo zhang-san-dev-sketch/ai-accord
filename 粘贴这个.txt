@@ -1,0 +1,48 @@
+════════════════════════════════════════════
+第一步：复制下面这一整行，粘到【标题】框里
+════════════════════════════════════════════
+
+A draft accord for AI governance: 18-month staged open-source for frontier weights
+
+
+════════════════════════════════════════════
+第二步：复制下面全部内容，粘到【正文】框里
+════════════════════════════════════════════
+
+I've been frustrated by how AI governance discussions go: either "regulate everything" or "open everything," and neither survives contact with an actual legislative process, because neither specifies a trigger, an auditor, or a cost model.
+
+So I tried to write one that does. Three mechanisms.
+
+1. Staged release.
+
+Frontier weights enter the public domain 18 months after first commercial inference, or at N+2 generations. The interesting part was closing the arbitrage: "research preview" can delay the commercial clock forever, and minor finetunes can fake generational progress. So there are three triggers, including a 30-month backstop from training completion, and "new generation" requires either 3x training compute or a 20% relative capability gain on public benchmarks.
+
+2. Two-layer guardrails.
+
+This is where I had to abandon my own first draft. I originally wrote "lift all guardrails for verified adults" — then realized a verified adult can also ask for synthesis pathways. So the draft splits it: value-layer filtering (sex, politics, offense, art) lifted for verified adults; capability-layer constraints (CBRN, autonomous exploit weaponization) never lifted. One is a value judgment. The other is an operational capacity for irreversible physical harm.
+
+3. Crime economics.
+
+Becker's model assumes the offender pays the cost. In cybersecurity they don't — botnet compute is paid for by infected victims. So "raise attack cost" does nothing to the attacker's margin. The fix isn't more defense, it's internalizing the externality: IoT security baselines, supply-chain liability, statutory update obligations.
+
+Two things I had to concede, and I'd rather say them up front than have them pointed out: unlearning is not a security boundary (few-shot finetuning restores erased capability — I had to move the whole CBRN defense from the knowledge layer to physical pathway control), and latency asymmetry can't stop zero-days (it's an enhancement, not a foundation).
+
+Full bilingual text, plus a 10-question FAQ that answers the strongest objections against it:
+
+https://github.com/zhang-san-dev-sketch/ai-accord
+
+I'm posting this to get it taken apart, not to get agreement.
+
+
+════════════════════════════════════════════
+第三步：发出去之后，马上在你自己帖子下面，
+        回复下面这段（这是评论区，不是正文）
+════════════════════════════════════════════
+
+Author here. Two things I'd rather flag myself than have flagged for me.
+
+First, unlearning doesn't work against anyone with compute. My first draft had "unlearn CBRN knowledge before open-sourcing" as the safety measure. Then I read enough capability-recovery papers to realize that's theater. The draft now moves the defense to physical pathway control (precursor registration, synthesis-order screening, export control) and explicitly admits open release shifts responsibility to national regimes. That's a real cost, and I'd rather state it than hide it.
+
+Second, the two-layer guardrail split is the load-bearing wall. If someone can show that value-layer and capability-layer can't actually be separated at the model level, Pillar II collapses. I suspect this is the weakest joint.
+
+What I'm least confident about: whether Pillar I survives export control at all, and whether the threshold secret sharing scheme is practically deployable at consumer scale. Happy to be told I'm wrong on either.

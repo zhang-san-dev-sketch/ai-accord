@@ -1,0 +1,101 @@
+════════════════════════════════════════
+发推顺序：1 → 2 → 3 → 4 → 5，一条一条发
+每发一条，等 60 秒再发下一条（新号连发太快会被限流）
+每条都在 280 字符以内，直接复制，不要改
+════════════════════════════════════════
+
+
+【第 1 楼】← 复制这一整段
+────────────────────────────────────────
+AI is sliding toward two extremes:
+
+1. A few giants permanently monopolizing foundational intelligence.
+2. Algorithmic paternalism — treating sober adults like infants who need 24/7 moral supervision.
+
+We don't need a sterile greenhouse. A 3-pillar framework to fix it: 🧵
+────────────────────────────────────────
+
+
+【第 2 楼】← 复制这一整段
+────────────────────────────────────────
+1/ Staged open-source mandate.
+
+A frontier model goes public 18 months after commercial launch — or at N+2 generations.
+
+The giant keeps that window to recoup R&D, then sells defense on the newer model. Monopoly becomes a delay, not a permanent wall.
+────────────────────────────────────────
+
+
+【第 3 楼】← 复制这一整段（这条最重要，别删）
+────────────────────────────────────────
+2/ Accountability-matched access.
+
+Verified adults who sign a responsibility covenant get zero moral filtering — on values.
+
+Not on capability. CBRN synthesis and exploit weaponization stay locked for everyone. Anyone who says otherwise is selling you something.
+────────────────────────────────────────
+
+
+【第 4 楼】← 复制这一整段
+────────────────────────────────────────
+3/ Crime-economics defense.
+
+Becker assumed offenders pay the cost. In cyber they don't — botnet compute is billed to infected victims. So "raise attack cost" changes nothing.
+
+The fix is internalizing the externality: IoT baselines, supply-chain liability, update mandates.
+────────────────────────────────────────
+
+
+【第 5 楼】← 复制这一整段（自己加链接）
+────────────────────────────────────────
+Full bilingual text, 10-question FAQ, and the two things I had to concede:
+
+github.com/zhang-san-dev-sketch/ai-accord
+
+Co-sign via issue or PR. I'd rather be corrected in public than agreed with in silence.
+────────────────────────────────────────
+
+
+════════════════════════════════════════
+可选：第 6 楼（如果你想要更硬的收尾）
+按自己口味决定，不加也能完整
+════════════════════════════════════════
+────────────────────────────────────────
+What I'm least confident about:
+
+— Unlearning isn't a security boundary. Few-shot finetuning restores erased capability.
+— Latency asymmetry can't stop a zero-day.
+
+Both are in the repo, stated plainly. Punch holes in them.
+────────────────────────────────────────
+
+
+════════════════════════════════════════
+中文引用推（Quote Tweet）
+用同一个号引用自己的第 1 楼发，别用新注册的小号
+════════════════════════════════════════
+────────────────────────────────────────
+写了一份《渐进式开源、人机权责对等与非对称平民防御公约》，挂到了 GitHub。
+
+三个机制：18 个月商业窗口期强制开源、成人实名换价值层自由（能力层不放开）、犯罪经济学 + 端侧小 AI 速度差防御。
+
+中英双语全文在仓库里，欢迎拍砖。
+────────────────────────────────────────
+
+
+════════════════════════════════════════
+发之前看一眼（就四条）
+════════════════════════════════════════
+
+1. 第 1 楼千万别放链接。X 对"首条带外链"的推文降权很厉害，
+   放在第 5 楼不影响传播。
+
+2. 不要 @ 任何人。@ylecun @sama @elonmusk @grok 这些都不会回复你，
+   而且正文里堆多个 @ 会进一步降权。真正会来看的，是刷到这条推的
+   人，不是被 @ 的人。
+
+3. 被提示"发得太快"就停 15 分钟再继续，不要硬刷。
+   新号连续发长串容易被判定 spam，一次触发，后面全被限。
+
+4. 全部发完就关掉 App。X 的传播是滞后的，前两小时数字难看是正常的，
+   盯着刷新不会让它变好。
