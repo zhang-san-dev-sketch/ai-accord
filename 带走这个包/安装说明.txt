@@ -1,0 +1,33 @@
+==============================================
+ X 控制脚本 · 自己电脑上跑（Windows/Mac 都行）
+==============================================
+
+【第一步：装 Python】
+没有 Python 的话，去 python.org 下载安装，装的时候
+勾选 "Add Python to PATH"。
+
+【第二步：装依赖】
+打开命令行（Windows 按 Win+R 输 cmd），执行：
+
+    pip install twikit
+
+【第三步：填凭据】
+在 xbot.py 同目录建一个文件 x_creds.json，内容：
+
+    {"username": "3j0mc", "password": "你的密码"}
+
+【第四步：跑】
+在 xbot.py 所在目录执行：
+
+    python xbot.py login          # 第一次登录，成功后免登录
+    python xbot.py check          # 看账号数据和推文表现
+    python xbot.py watch          # 拉所有回复你的评论
+    python xbot.py search "open source AI"    # 搜英文帖
+    python xbot.py search "AI governance" Top # 搜热门帖
+
+【注意事项】
+1. 电脑上需要能访问 X（你现在已经有这个条件）。
+2. search 和 watch 是纯读操作，随便用。
+3. post/reply 是写操作，新号少用，手动发更安全。
+4. 每次跑 search 之间隔几分钟，别连续刷。
+==============================================
