@@ -1,0 +1,100 @@
+════════════════════════════════════════
+发推顺序：1 → 2 → 3 → 4 → 5 → 6 → 7 → 8
+每条间隔 60 秒；第 1 条不要放链接
+（每条下方是中文大意，供你核对，不要复制）
+════════════════════════════════════════
+
+
+【第 1 条】← 复制
+────────────────────────────────────────
+On Nov 20, Levent Alpöge announced a proof of the Riemann Hypothesis. He did it with Claude.
+
+He has admitted he does not fully understand parts of the proof he published.
+
+That detail matters more than the theorem. Something changed about the word "impossible" this year.
+────────────────────────────────────────
+中文大意：11月20日，Alpöge 宣布证明了黎曼猜想，用的是 Claude。他自己承认没完全读懂自己发布的证明。这个细节比定理本身更重要——"不可能"这个词，今年变了。
+
+
+【第 2 条】← 复制
+────────────────────────────────────────
+Alpöge is a mathematician at Anthropic. In his own words: he set the direction, and near the end Claude went past him — "flying, dancing, glowing" at the finish line.
+
+The proof: 17 million lines of Lean. No readable paper. The machine checks it. Humans still read.
+────────────────────────────────────────
+中文大意：Alpöge 是 Anthropic 的数学家。他自己的原话：方向是他定的，快到最后时 Claude 超过了他——"在终点附近飞翔、舞动、光芒四射"。证明是 1700 万行 Lean 代码，没有可读论文。机器能验证，人类还在读。
+
+
+【第 3 条】← 复制
+────────────────────────────────────────
+Three weeks later, OpenAI published 12 new math papers: Schanuel, abc, a second route into the Riemann hypothesis. Some already Lean-verified.
+
+Not one lab. Not one paper. A production line. Each result cost about 3 hours of a model thinking.
+────────────────────────────────────────
+中文大意：三周后 OpenAI 又发了 12 篇数学论文：Schanuel、abc、黎曼猜想的第二条路径。部分已完成 Lean 验证。不是一个实验室、一篇论文——是一条流水线。每个成果平均消耗模型"思考"约 3 小时。
+
+
+【第 4 条】← 复制
+────────────────────────────────────────
+Everyone is asking what this means for math.
+
+I think it's a demo of something wider: the cost of making a thing exist just collapsed.
+
+The bottleneck moved. It is no longer "can it be done" — it is "what is worth doing."
+────────────────────────────────────────
+中文大意：大家在问这对数学意味着什么。我看到的是一个更广的演示：让一个东西存在的成本刚刚崩塌了。瓶颈转移了——不再是"能不能做到"，而是"什么值得做"。
+
+
+【第 5 条】← 复制
+────────────────────────────────────────
+I first wanted to say: young people should use AI to outrun people who don't.
+
+Too weak. The sharper version: don't "learn AI tools." Use AI to rebuild the field you already know.
+
+Alpöge didn't become an AI engineer. He pointed Claude at mathematics — his own field.
+────────────────────────────────────────
+中文大意：我本想说：年轻人该用 AI 跑赢不会用 AI 的人。太弱了。更准的说法是：别"学 AI 工具"，用 AI 重构你本来就懂的领域。Alpöge 没有变成 AI 工程师——他把 Claude 指向了数学，他自己的领域。
+
+
+【第 6 条】← 复制
+────────────────────────────────────────
+Everyone in AI is calling for deceleration.
+
+I think that's wrong. General-purpose technologies don't slow for a consensus. The Industrial Revolution didn't slow to preserve Britain — it moved the center of the world to the US.
+
+We should be accelerating.
+────────────────────────────────────────
+中文大意：所有人在喊减速。我觉得这个直觉是错的。通用技术不会因为共识呼吁就慢下来。工业革命没有为了保住英国而慢下来——它把世界中心搬到了美国。我们应该加速。
+
+
+【第 7 条】← 复制
+────────────────────────────────────────
+The question everyone asks is wrong: "What will happen to us?"
+
+Replace it: what should we rebuild — and can we define it before someone else does?
+
+The people who built the factory, the corporation, the industrial city — they didn't adapt to the future. They wrote it first.
+────────────────────────────────────────
+中文大意：大家问的问题就问错了：「我们会怎样？」换成：「我们该重构出什么？」以及：能不能在别人之前把它定义出来？造出工业城市、工厂、公司的人，不是适应了未来——他们先写了未来。
+
+
+【第 8 条】← 复制
+────────────────────────────────────────
+So: pick a field you actually know. Point the strongest tool you can reach at it. Rebuild one piece of it before the people who own the tools do it for you.
+
+That is not "learning AI."
+
+That is reconstruction.
+────────────────────────────────────────
+中文大意：所以：挑一个你真正懂的领域。把你能拿到的最强工具指向它。在掌握工具的人替你做完之前，先重构它的一块。这不是"学 AI"，这是重构。
+
+
+════════════════════════════════════════
+可选第 9 条（想带仓库链接时用，不带也完整）
+════════════════════════════════════════
+────────────────────────────────────────
+This is the same logic behind the accord I published: frontier models come out of the vault 18 months after launch, so the rebuilding doesn't belong only to whoever owns the compute.
+
+github.com/zhang-san-dev-sketch/ai-accord
+────────────────────────────────────────
+中文大意：这也是我那份公约背后的逻辑：前沿模型上线 18 个月后必须出库，这样重构这件事才不会只属于拥有算力的人。链接。
