@@ -1,0 +1,48 @@
+════════════════════════════════════════
+长推文版（一贴发完，不用串）
+先试：把下面整段粘进发帖框，看能不能发出去
+  → 能发：直接发
+  → 提示超限：回去发「新感悟-推文串.txt」的 8 条串
+════════════════════════════════════════
+
+
+【A · 感悟长推文】← 复制整段
+────────────────────────────────────────
+On Nov 20, Levent Alpöge announced a proof of the Riemann Hypothesis. He did it with Claude. He has admitted he does not fully understand parts of the proof he published.
+
+Three weeks later, OpenAI published 12 new math papers — Schanuel, abc, a second route into the Riemann Hypothesis. Some already machine-verified. About 3 hours of model thinking per result.
+
+Everyone is asking what this means for math. I think it's a demo of something wider: the cost of making a thing exist just collapsed. The bottleneck moved — from "can it be done" to "what is worth doing."
+
+I first wanted to say: young people should use AI to outrun people who don't. Too weak. The sharper version: don't "learn AI tools." Use AI to rebuild the field you already know. Alpöge didn't become an AI engineer. He pointed Claude at mathematics — his own field. The field you know isn't an obstacle to using AI; it's the only thing that makes your use of it non-trivial.
+
+Everyone in AI is calling for deceleration. I think that's wrong. General-purpose technologies don't slow for a consensus. The Industrial Revolution didn't slow to preserve Britain — it moved the center of the world to the US. We should be accelerating.
+
+And the question everyone asks is wrong: "What will happen to us?" Replace it: what should we rebuild — and can we define it before someone else does? The people who built the factory, the corporation, the industrial city didn't adapt to the future. They wrote it first.
+
+So: pick a field you actually know. Point the strongest tool you can reach at it. Rebuild one piece of it before the people who own the tools do it for you.
+
+That's not "learning AI." That's reconstruction.
+
+github.com/zhang-san-dev-sketch/reconstruction
+────────────────────────────────────────
+
+
+【B · 宣言精华长推文】← 复制整段
+────────────────────────────────────────
+Almost every AI governance proposal fails the same test: it names a value and no mechanism.
+
+So I wrote one with triggers, auditors, and costs. A draft accord on AI governance:
+
+1. Staged open-source. A frontier model's weights go public 18 months after first commercial inference, or at N+2 generations. Three triggers to close the arbitrage: "research preview" delaying the clock, minor finetunes faking generations, a 30-month backstop from training completion.
+
+2. Two-layer guardrails. Verified adults who sign a responsibility covenant get zero moral filtering on the value layer — sex, politics, offense, art. Not on the capability layer: CBRN synthesis and exploit weaponization stay locked for everyone. Without that split, "adult autonomy" and "don't build bioweapons" contradict each other.
+
+3. Crime economics. Becker assumes the offender pays the cost. In cyber they don't — botnet compute is billed to infected victims. So "raise attack cost" changes nothing. The fix is internalizing the externality: IoT baselines, supply-chain liability, update mandates.
+
+Two things I had to concede: unlearning is not a security boundary (few-shot finetuning restores erased capability), and latency asymmetry can't stop a zero-day.
+
+Full text, 10-question FAQ, and the parts I'm least sure about:
+
+github.com/zhang-san-dev-sketch/ai-accord
+────────────────────────────────────────
