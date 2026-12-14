@@ -432,3 +432,9 @@ v2.0 的"以快打慢"论证有一个**未被言明的前提**：攻击者被排
 > 本公约以 **CC BY-SA 4.0** 授权。欢迎翻译、改编、批注与反驳。**反驳比赞同更有价值。**
 >
 > Licensed under **CC BY-SA 4.0**. Translation, adaptation, annotation, and rebuttal are all welcome. **Rebuttal is worth more than agreement.**
+
+---
+
+## 相关文章 / Companion Essay
+
+- **[Reconstruction](https://github.com/zhang-san-dev-sketch/reconstruction)** — 为什么"用 AI 重构你熟悉的领域"是这一代人的任务（中英双语）。*Why "rebuild the field you already know" is the task of this generation.*
